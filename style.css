@@ -45,6 +45,7 @@ footer p{margin-top:1rem}
 .prose li+li,.timeline ul li+li{margin-top:.35rem}
 .prose>*{max-width:62ch}.prose h3{margin:2rem 0 .4rem}.prose h3:first-child{margin-top:0}
 .big{font-size:1.35rem;line-height:1.45}
+.prose .banner{display:block;width:min(100%,22rem);height:auto;border-radius:.5rem;margin-top:1rem}
 .prose .meter{max-width:none;height:1.5rem;border-radius:.4rem;background:#dbe4dd;margin-top:2rem;overflow:hidden}
 .meter span{display:block;width:27.5%;height:100%;background:var(--amber);border-right:3px solid var(--green)}
 .prose .scale{max-width:none;display:flex;justify-content:space-between;gap:1rem;margin-top:.5rem}
